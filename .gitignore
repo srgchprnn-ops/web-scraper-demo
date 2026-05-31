@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Результаты парсинга (кроме примера)
+data/
+!data/sample_books.json
