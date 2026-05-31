@@ -5,5 +5,5 @@ __pycache__/
 venv/
 
 # Результаты парсинга (кроме примера)
-data/
+data/*
 !data/sample_books.json
